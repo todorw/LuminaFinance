@@ -1,0 +1,40 @@
+{
+  "name": "lumina-protocol",
+  "version": "0.1.0",
+  "description": "Lumina — Agentic RWA Yield Optimizer on Solana",
+  "private": true,
+  "workspaces": [
+    "app"
+  ],
+  "scripts": {
+    "build":        "anchor build",
+    "test":         "anchor test --skip-local-validator",
+    "test:local":   "anchor test",
+    "deploy:devnet": "anchor deploy --provider.cluster devnet",
+    "lint":         "eslint 'scripts/**/*.ts' 'tests/**/*.ts'",
+    "mint:create":  "ts-node scripts/create-rwa-mint.ts",
+    "vault:init":   "ts-node scripts/initialize-vault.ts",
+    "kyc:register": "ts-node scripts/register-kyc.ts"
+  },
+  "devDependencies": {
+    "@coral-xyz/anchor":          "^0.30.1",
+    "@solana/spl-token":          "^0.4.9",
+    "@solana/web3.js":            "^1.95.4",
+    "@types/bn.js":               "^5.1.6",
+    "@types/chai":                "^4.3.20",
+    "@types/mocha":               "^10.0.10",
+    "@types/node":                "^22.10.2",
+    "@typescript-eslint/eslint-plugin": "^8.18.2",
+    "@typescript-eslint/parser":  "^8.18.2",
+    "chai":                       "^4.5.0",
+    "eslint":                     "^9.17.0",
+    "mocha":                      "^10.8.2",
+    "ts-mocha":                   "^10.0.0",
+    "ts-node":                    "^10.9.2",
+    "typescript":                 "^5.7.2"
+  },
+  "dependencies": {
+    "bs58":   "^6.0.0",
+    "dotenv": "^16.4.7"
+  }
+}
