@@ -1,0 +1,95 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Lumina Design System ─────────────────────────────────────────────────── */
+:root {
+  /* Brand colours */
+  --lumina-gold:        #f0c050;
+  --lumina-gold-muted:  #a88535;
+  --lumina-blue:        #3b82f6;
+  --lumina-blue-dark:   #1d4ed8;
+  --lumina-green:       #22c55e;
+  --lumina-red:         #ef4444;
+
+  /* Surface colours (dark-first) */
+  --surface-base:       #030712;   /* gray-950 */
+  --surface-raised:     #111827;   /* gray-900 */
+  --surface-overlay:    #1f2937;   /* gray-800 */
+  --surface-border:     #374151;   /* gray-700 */
+
+  /* Typography */
+  --text-primary:       #f9fafb;
+  --text-secondary:     #9ca3af;
+  --text-tertiary:      #6b7280;
+
+  /* Spacing scale */
+  --radius-sm:   6px;
+  --radius-md:   10px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+}
+
+/* ── Base resets ─────────────────────────────────────────────────────────── */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ── Scrollbar (Webkit) ──────────────────────────────────────────────────── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--surface-base); }
+::-webkit-scrollbar-thumb { background: var(--surface-border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #4b5563; }
+
+/* ── Glass morphism card ─────────────────────────────────────────────────── */
+.glass-card {
+  background: rgba(17, 24, 39, 0.6);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(55, 65, 81, 0.5);
+}
+
+/* ── Gradient text ───────────────────────────────────────────────────────── */
+.gradient-text {
+  background: linear-gradient(135deg, #f0c050 0%, #f97316 50%, #ec4899 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* ── Subtle grid background ──────────────────────────────────────────────── */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(55, 65, 81, 0.2) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(55, 65, 81, 0.2) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* ── Glow effects ────────────────────────────────────────────────────────── */
+.glow-gold  { box-shadow: 0 0 32px rgba(240, 192, 80, 0.15); }
+.glow-blue  { box-shadow: 0 0 32px rgba(59, 130, 246, 0.15); }
+.glow-green { box-shadow: 0 0 32px rgba(34, 197, 94, 0.10); }
+
+/* ── Wallet adapter overrides ────────────────────────────────────────────── */
+.wallet-adapter-button {
+  background: var(--lumina-blue) !important;
+  border-radius: var(--radius-md) !important;
+  font-family: inherit !important;
+  font-weight: 500 !important;
+  font-size: 14px !important;
+  height: 40px !important;
+  padding: 0 16px !important;
+  transition: background 0.2s ease !important;
+}
+.wallet-adapter-button:hover {
+  background: var(--lumina-blue-dark) !important;
+}
+.wallet-adapter-modal-wrapper {
+  background: var(--surface-raised) !important;
+  border: 1px solid var(--surface-border) !important;
+  border-radius: var(--radius-xl) !important;
+}
