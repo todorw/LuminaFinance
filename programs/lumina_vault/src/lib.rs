@@ -9,7 +9,7 @@ pub mod state;
 
 use instructions::*;
 
-declare_id!("LMNAVLTxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx");
+declare_id!("5Va3xDADsf2PPKriTYhCjGbH8oyi8EvNXabLdZ5TFj3f");
 
 #[program]
 pub mod lumina_vault {
@@ -22,6 +22,13 @@ pub mod lumina_vault {
         params: VaultInitParams,
     ) -> Result<()> {
         instructions::initialize::handler(ctx, params)
+    }
+
+    /// Admin: create and initialise the LP share mint for this vault.
+    /// Must be called once after `initialize_vault`, before first deposit.
+    /// The mint authority is the vault PDA — only vault logic can mint/burn.
+    pub fn init_lp_mint(ctx: Context<InitLpMint>) -> Result<()> {
+        instructions::init_lp_mint::handler(ctx)
     }
 
     /// Deposit RWA tokens into the vault and receive LP shares.
