@@ -8,7 +8,7 @@ pub mod instructions;
 use instructions::*;
 use state::{KYCParams, KYCRecord};
 
-declare_id!("LMNAHOOKxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx");
+declare_id!("8tPK14X8iecnZCh1M536YpTGC21ryw9k2BZWskDTGCsG");
 
 /// Sanctioned country codes (ISO 3166-1 alpha-2, packed as u16 big-endian).
 /// Expand this list as needed — currently: KP (North Korea), IR (Iran),
