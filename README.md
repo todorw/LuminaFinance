@@ -93,7 +93,7 @@ lumina/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/your-org/lumina.git
+git clone https://github.com/TodorW/LuminaFinance.git
 cd lumina
 npm install
 ```
