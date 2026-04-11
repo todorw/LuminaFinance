@@ -7,14 +7,19 @@
     "app"
   ],
   "scripts": {
-    "build":        "anchor build",
-    "test":         "anchor test --skip-local-validator",
-    "test:local":   "anchor test",
-    "deploy:devnet": "anchor deploy --provider.cluster devnet",
-    "lint":         "eslint 'scripts/**/*.ts' 'tests/**/*.ts'",
-    "mint:create":  "ts-node scripts/create-rwa-mint.ts",
-    "vault:init":   "ts-node scripts/initialize-vault.ts",
-    "kyc:register": "ts-node scripts/register-kyc.ts"
+    "build":                "anchor build",
+    "test":                 "anchor test --skip-local-validator",
+    "test:local":           "anchor test",
+    "deploy:devnet":        "anchor deploy --provider.cluster devnet",
+    "lint":                 "eslint 'scripts/**/*.ts' 'tests/**/*.ts'",
+    "setup:mint":           "ts-node scripts/create-rwa-mint.ts",
+    "setup:vault":          "ts-node scripts/initialize-vault.ts",
+    "setup:lp-mint":        "ts-node scripts/init-lp-mint.ts",
+    "setup:hook":           "ts-node scripts/init-extra-account-meta-list.ts",
+    "setup:kyc":            "ts-node scripts/register-kyc.ts",
+    "setup:all":            "npm run setup:mint && npm run setup:vault && npm run setup:lp-mint && npm run setup:hook",
+    "app:dev":              "cd app && npm run dev",
+    "app:build":            "cd app && npm run build"
   },
   "devDependencies": {
     "@coral-xyz/anchor":          "^0.30.1",
