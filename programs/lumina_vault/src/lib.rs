@@ -9,7 +9,7 @@ pub mod state;
 
 use instructions::*;
 
-declare_id!("5Va3xDADsf2PPKriTYhCjGbH8oyi8EvNXabLdZ5TFj3f");
+declare_id!("LMNAVLTxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx");
 
 #[program]
 pub mod lumina_vault {

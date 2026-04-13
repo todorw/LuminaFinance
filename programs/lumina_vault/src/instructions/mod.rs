@@ -3,6 +3,7 @@ pub mod deposit;
 pub mod harvest;
 pub mod init_lp_mint;
 pub mod initialize;
+pub mod jupiter_cpi;
 pub mod rebalance;
 pub mod withdraw;
 
