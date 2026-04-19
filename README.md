@@ -4,7 +4,6 @@
 
 **Agentic RWA Yield Optimizer on Solana**
 
-[![CI](https://github.com/your-org/lumina/actions/workflows/ci.yml/badge.svg)](https://github.com/your-org/lumina/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Solana](https://img.shields.io/badge/Solana-1.18-9945FF?logo=solana)](https://solana.com)
 [![Anchor](https://img.shields.io/badge/Anchor-0.30.1-blue)](https://anchor-lang.com)
@@ -94,8 +93,8 @@ lumina/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/your-org/lumina.git
-cd lumina
+git clone https://github.com/TodorW/LuminaFinance.git
+cd LuminaFinance
 npm install
 ```
 
